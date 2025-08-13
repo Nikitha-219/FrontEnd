@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Student List</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+    <h1>View Student List</h1>
+
+    <!-- Filters Section -->
+    <div class="filters">
+        <label for="course">Course:</label>
+        <select id="course">
+            <option>Select Course</option>
+            <option>Data Structure</option>
+            <option>Frontend</option>
+            <option>Database Systems</option>
+        </select>
+
+        <label for="section">Section:</label>
+        <select id="section">
+            <option>Select Section</option>
+            <option>A</option>
+            <option>B</option>
+        </select>
+
+        <label for="Year">Year:</label>
+        <select id="Year">
+            <option>Select Year</option>
+            <option>2023-2024</option>
+            <option>2024-2025</option>
+        </select>
+
+        <label for="semester">Semester:</label>
+        <select id="semester">
+            <option>Select Semester</option>
+            <option>1</option>
+            <option>2</option>
+        </select>
+    </div>
+
+    <!-- Students Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>StudentID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2400032844</td>
+                <td>Nikitha</td>
+                <td>nikitha@example.com</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>2400033029</td>
+                <td>Manaswini</td>
+                <td>manaswini@example.com</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>2400032883</td>
+                <td>Himaja</td>
+                <td>himaja@example.com</td>
+                <td>Inactive</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

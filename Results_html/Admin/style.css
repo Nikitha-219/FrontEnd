@@ -1,0 +1,43 @@
+body {
+    background-color: #e8f9ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.dashboard-title {
+    color: black;
+    margin-top: 20px;
+}
+
+.dashboard-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.dashboard-item {
+    background-color: white;
+    width: 150px;
+    height: 150px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 10px;
+    transition: transform 0.2s;
+}
+
+.dashboard-item img {
+    width: 80px;
+    height: 80px;
+    margin-top: 10px;
+}
+
+.dashboard-item p {
+    margin-top: 15px;
+    font-weight: bold;
+    color:#12387a;
+}
+.dashboard-item:hover {
+    transform: scale(1.05);
+}

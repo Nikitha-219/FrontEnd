@@ -1,0 +1,67 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eef3ff, #d8e6ff);
+    margin: 0;
+    padding: 20px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #002b5c;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Table Styling */
+table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Table Header */
+thead {
+    background-color: #002b5c;
+    color: white;
+}
+
+th {
+    padding: 12px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* Table Data */
+td {
+    padding: 10px;
+    text-align: center;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Row Hover Effect */
+tbody tr:hover {
+    background-color: #f5f9ff;
+}
+
+/* View Button Styling */
+.btn-view {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-view:hover {
+    background-color: #004c99;
+}

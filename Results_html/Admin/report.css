@@ -1,0 +1,131 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page heading */
+.user-heading {
+    color: #2c3e50;
+    font-size: 2.3em;
+    margin-top: 20px;
+}
+
+/* Card container */
+.user-card {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    width: 85%;
+    margin-top: 20px;
+}
+
+/* Image styling */
+.faculty {
+    border-radius: 50%;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+/* Form styling */
+form {
+    margin-top: 20px;
+    text-align: left;
+    display: inline-block;
+    width: 60%;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2980b9;
+    box-shadow: 0 0 4px rgba(41, 128, 185, 0.5);
+}
+
+/* Submit button */
+button[type="submit"] {
+    background-color: #2c3e50;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #1f2d3a;
+}
+
+/* Tabs container */
+.tabs {
+    margin-top: 30px;
+}
+
+/* Tab buttons */
+.tab-buttons {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.tab-buttons button {
+    background-color: #ecf0f1;
+    border: none;
+    padding: 8px 14px;
+    margin: 3px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.tab-buttons button:hover {
+    background-color: #bdc3c7;
+}
+
+/* Tab content */
+.tab-content {
+    display: block; /* You can later change this to 'none' and toggle via JS */
+    margin-top: 15px;
+    text-align: left;
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background-color: #34495e;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f4f6;
+}
